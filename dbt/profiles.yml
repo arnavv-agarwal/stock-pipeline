@@ -1,0 +1,12 @@
+﻿stock_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: dbt_user
+      password: dbt_pass
+      port: 5432
+      dbname: stock_db
+      schema: staging
+      threads: 4

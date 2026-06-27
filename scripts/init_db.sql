@@ -1,0 +1,8 @@
+﻿CREATE DATABASE stock_db;
+CREATE USER dbt_user WITH PASSWORD 'dbt_pass';
+GRANT ALL PRIVILEGES ON DATABASE stock_db TO dbt_user;
+\c stock_db;
+CREATE SCHEMA IF NOT EXISTS raw;
+CREATE SCHEMA IF NOT EXISTS staging;
+CREATE SCHEMA IF NOT EXISTS marts;
+GRANT ALL ON SCHEMA raw, staging, marts TO dbt_user;
